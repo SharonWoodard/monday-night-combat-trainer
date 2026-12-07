@@ -1,0 +1,7 @@
+{
+  "package": "monday-night-combat-trainer",
+  "target": "Monday Night Combat Dedicated Server",
+  "version": "v1.8.5",
+  "arch": "x86_64",
+  "salt": "fac3a4"
+}
